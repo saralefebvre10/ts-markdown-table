@@ -1,0 +1,17 @@
+{
+  "name": "ts-markdown-table",
+  "version": "0.1.0",
+  "description": "Takes rows of data and formats them as a Markdown table.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {}
+}
